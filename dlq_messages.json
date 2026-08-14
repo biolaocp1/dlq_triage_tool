@@ -1,0 +1,127 @@
+[
+  {
+    "message_id": "msg-001",
+    "failed_at": "2026-08-01T10:00:00Z",
+    "source": "order-events",
+    "payload": {
+      "order_id": "o-1001",
+      "customer_id": "c-1"
+    },
+    "error_type": "KeyError",
+    "error_message": "customer_tier",
+    "stack_fingerprint": "orders-v4:pricing.py:88:customer_tier",
+    "retry_count": 3
+  },
+  {
+    "message_id": "msg-002",
+    "failed_at": "2026-08-01T10:01:00Z",
+    "source": "order-events",
+    "payload": {
+      "order_id": "o-1002",
+      "customer_id": "c-2"
+    },
+    "error_type": "KeyError",
+    "error_message": "customer_tier",
+    "stack_fingerprint": "orders-v4:pricing.py:88:customer_tier",
+    "retry_count": 3
+  },
+  {
+    "message_id": "msg-003",
+    "failed_at": "2026-08-01T10:02:00Z",
+    "source": "order-events",
+    "payload": {
+      "order_id": "o-1003",
+      "customer_id": "c-3"
+    },
+    "error_type": "KeyError",
+    "error_message": "customer_tier",
+    "stack_fingerprint": "orders-v4:pricing.py:88:customer_tier",
+    "retry_count": 3
+  },
+  {
+    "message_id": "msg-004",
+    "failed_at": "2026-08-01T10:03:00Z",
+    "source": "order-events",
+    "payload": {
+      "order_id": "o-1004",
+      "customer_id": "c-4"
+    },
+    "error_type": "KeyError",
+    "error_message": "customer_tier",
+    "stack_fingerprint": "orders-v4:pricing.py:88:customer_tier",
+    "retry_count": 3
+  },
+  {
+    "message_id": "msg-005",
+    "failed_at": "2026-08-01T11:00:00Z",
+    "source": "checkout-events",
+    "payload": {
+      "order_id": "o-2001",
+      "currency": null
+    },
+    "error_type": "ValidationError",
+    "error_message": "missing required field: currency",
+    "stack_fingerprint": "schema:checkout:v2:currency",
+    "retry_count": 0
+  },
+  {
+    "message_id": "msg-006",
+    "failed_at": "2026-08-01T11:10:00Z",
+    "source": "partner-import",
+    "payload": {
+      "customer": "x1"
+    },
+    "error_type": "SchemaError",
+    "error_message": "missing required field: external_id",
+    "stack_fingerprint": "partner-v1:external_id",
+    "retry_count": 0
+  },
+  {
+    "message_id": "msg-007",
+    "failed_at": "2026-08-01T11:11:00Z",
+    "source": "partner-import",
+    "payload": {
+      "customer": "x2"
+    },
+    "error_type": "SchemaError",
+    "error_message": "missing required field: external_id",
+    "stack_fingerprint": "partner-v1:external_id",
+    "retry_count": 0
+  },
+  {
+    "message_id": "msg-008",
+    "failed_at": "2026-08-01T11:12:00Z",
+    "source": "partner-import",
+    "payload": {
+      "customer": "x3"
+    },
+    "error_type": "SchemaError",
+    "error_message": "missing required field: external_id",
+    "stack_fingerprint": "partner-v1:external_id",
+    "retry_count": 0
+  },
+  {
+    "message_id": "msg-009",
+    "failed_at": "2026-08-01T12:00:00Z",
+    "source": "billing-events",
+    "payload": {
+      "invoice_id": "i-1"
+    },
+    "error_type": "TimeoutError",
+    "error_message": "payment API timeout",
+    "stack_fingerprint": "billing:processor-timeout",
+    "retry_count": 5
+  },
+  {
+    "message_id": "msg-010",
+    "failed_at": "2026-08-01T13:00:00Z",
+    "source": "shipment-events",
+    "payload": {
+      "shipment_id": "s-1"
+    },
+    "error_type": "IntegrityError",
+    "error_message": "duplicate key violates unique constraint shipment_external_id",
+    "stack_fingerprint": "shipments:unique-external-id",
+    "retry_count": 2
+  }
+]

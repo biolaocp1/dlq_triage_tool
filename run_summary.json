@@ -1,0 +1,18 @@
+{
+  "messages_analyzed": 10,
+  "category_counts": {
+    "application_bug": 4,
+    "bad_input": 4,
+    "dependency_failure": 1,
+    "data_or_idempotency": 1
+  },
+  "high_bug_likelihood_messages": [
+    "msg-001",
+    "msg-002",
+    "msg-003",
+    "msg-004"
+  ],
+  "safe_replay_examples_approved": 2,
+  "unsafe_replay_example_blocked": true,
+  "tests_passed": 5
+}
